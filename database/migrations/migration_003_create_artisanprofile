@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS "ArtisanProfile" (
+  "id" TEXT PRIMARY KEY DEFAULT gen_random_uuid(),
+  "userId" TEXT NOT NULL,
+  "bio" TEXT,
+  "profilePictureUrl" TEXT,
+  "createdAt" TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP NOT NULL
+);

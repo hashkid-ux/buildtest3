@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS "Order" (
+  "id" TEXT PRIMARY KEY DEFAULT gen_random_uuid(),
+  "buyerId" TEXT NOT NULL,
+  "totalAmount" DOUBLE PRECISION NOT NULL,
+  "status" TEXT NOT NULL,
+  "createdAt" TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP NOT NULL
+);
